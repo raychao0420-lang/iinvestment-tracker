@@ -1,12 +1,12 @@
 {
-  "updated": "2026/12/02 00:22",
+  "updated": "2026/12/02 10:03",
   "indices": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7393.58,
-      "change": 48.85,
-      "pct": 0.67,
+      "price": 7404.2,
+      "change": 59.47,
+      "pct": 0.81,
       "date": "12/01",
       "prev_close": 7344.73,
       "prev_date": "11/30"
@@ -14,9 +14,9 @@
     {
       "symbol": "^IXIC",
       "name": "NASDAQ",
-      "price": 24692.27,
-      "change": 213.06,
-      "pct": 0.87,
+      "price": 24800.05,
+      "change": 320.84,
+      "pct": 1.31,
       "date": "12/01",
       "prev_close": 24479.21,
       "prev_date": "11/30"
@@ -24,9 +24,9 @@
     {
       "symbol": "^DJI",
       "name": "道瓊",
-      "price": 50958.98,
-      "change": 135.25,
-      "pct": 0.27,
+      "price": 50935.33,
+      "change": 111.6,
+      "pct": 0.22,
       "date": "12/01",
       "prev_close": 50823.73,
       "prev_date": "11/30"
@@ -34,8 +34,8 @@
     {
       "symbol": "^RUT",
       "name": "羅素 2000",
-      "price": 2766.16,
-      "change": 14.9,
+      "price": 2766.06,
+      "change": 14.8,
       "pct": 0.54,
       "date": "12/01",
       "prev_close": 2751.26,
@@ -44,9 +44,9 @@
     {
       "symbol": "^SOX",
       "name": "費城半導體",
-      "price": 9749.79,
-      "change": 311.08,
-      "pct": 3.3,
+      "price": 9883.19,
+      "change": 444.48,
+      "pct": 4.71,
       "date": "12/01",
       "prev_close": 9438.71,
       "prev_date": "11/30"
