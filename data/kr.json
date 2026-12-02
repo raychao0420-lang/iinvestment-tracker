@@ -1,12 +1,12 @@
 {
-  "updated": "2026/12/02 14:49",
+  "updated": "2026/12/02 21:59",
   "indices": [
     {
       "symbol": "^KS11",
       "name": "KOSPI",
-      "price": 5331.1,
-      "change": 46.52,
-      "pct": 0.88,
+      "price": 5348.86,
+      "change": 64.28,
+      "pct": 1.22,
       "date": "12/02",
       "prev_close": 5284.58,
       "prev_date": "12/01"
@@ -14,9 +14,9 @@
     {
       "symbol": "^KQ11",
       "name": "KOSDAQ",
-      "price": 731.46,
-      "change": -0.26,
-      "pct": -0.04,
+      "price": 732.2,
+      "change": 0.48,
+      "pct": 0.07,
       "date": "12/02",
       "prev_close": 731.72,
       "prev_date": "12/01"
@@ -26,9 +26,9 @@
     {
       "symbol": "005930.KS",
       "name": "三星電子",
-      "price": 194400.0,
-      "change": 1200.0,
-      "pct": 0.62,
+      "price": 195500.0,
+      "change": 2300.0,
+      "pct": 1.19,
       "date": "12/02",
       "prev_close": 193200.0,
       "prev_date": "12/01"
@@ -36,9 +36,9 @@
     {
       "symbol": "000660.KS",
       "name": "SK 海力士",
-      "price": 1284000.0,
-      "change": 24000.0,
-      "pct": 1.9,
+      "price": 1291000.0,
+      "change": 31000.0,
+      "pct": 2.46,
       "date": "12/02",
       "prev_close": 1260000.0,
       "prev_date": "12/01"
@@ -46,9 +46,9 @@
     {
       "symbol": "042700.KS",
       "name": "漢美半導體",
-      "price": 175700.0,
-      "change": 2300.0,
-      "pct": 1.33,
+      "price": 176500.0,
+      "change": 3100.0,
+      "pct": 1.79,
       "date": "12/02",
       "prev_close": 173400.0,
       "prev_date": "12/01"
@@ -68,9 +68,9 @@
     {
       "symbol": "034220.KS",
       "name": "LG Display",
-      "price": 6920.0,
-      "change": 90.0,
-      "pct": 1.32,
+      "price": 6940.0,
+      "change": 110.0,
+      "pct": 1.61,
       "date": "12/02",
       "prev_close": 6830.0,
       "prev_date": "12/01"
