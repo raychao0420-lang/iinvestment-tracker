@@ -1,5 +1,5 @@
 {
-  "updated": "2026/12/02 10:03",
+  "updated": "2026/12/02 12:59",
   "indices": [
     {
       "symbol": "^GSPC",
@@ -56,9 +56,9 @@
     {
       "symbol": "TSM",
       "name": "台積電 ADR",
-      "price": 374.26,
-      "change": 8.89,
-      "pct": 2.43,
+      "price": 378.32,
+      "change": 12.95,
+      "pct": 3.54,
       "date": "12/01",
       "prev_close": 365.37,
       "prev_date": "11/30"
@@ -66,9 +66,9 @@
     {
       "symbol": "MU",
       "name": "美光 MU",
-      "price": 710.72,
-      "change": 20.26,
-      "pct": 2.93,
+      "price": 731.58,
+      "change": 41.12,
+      "pct": 5.96,
       "date": "12/01",
       "prev_close": 690.46,
       "prev_date": "11/30"
@@ -76,9 +76,9 @@
     {
       "symbol": "TSLA",
       "name": "特斯拉 TSLA",
-      "price": 422.73,
-      "change": 9.0,
-      "pct": 2.18,
+      "price": 424.46,
+      "change": 10.73,
+      "pct": 2.59,
       "date": "12/01",
       "prev_close": 413.73,
       "prev_date": "11/30"
@@ -86,9 +86,9 @@
     {
       "symbol": "SPCX",
       "name": "SpaceX",
-      "price": 139.14,
-      "change": 1.22,
-      "pct": 0.88,
+      "price": 137.5,
+      "change": -0.42,
+      "pct": -0.3,
       "date": "12/01",
       "prev_close": 137.92,
       "prev_date": "11/30"
@@ -96,9 +96,9 @@
     {
       "symbol": "EWT",
       "name": "摩台指 EWT",
-      "price": 93.6,
-      "change": 2.69,
-      "pct": 2.96,
+      "price": 94.06,
+      "change": 3.15,
+      "pct": 3.46,
       "date": "12/01",
       "prev_close": 90.91,
       "prev_date": "11/30"
@@ -106,9 +106,9 @@
     {
       "symbol": "EWJ",
       "name": "日股 ETF EWJ",
-      "price": 91.04,
-      "change": 1.11,
-      "pct": 1.23,
+      "price": 90.89,
+      "change": 0.96,
+      "pct": 1.07,
       "date": "12/01",
       "prev_close": 89.93,
       "prev_date": "11/30"
@@ -118,9 +118,9 @@
     {
       "symbol": "AMZN",
       "name": "亞馬遜 AWS",
-      "price": 256.25,
-      "change": -2.49,
-      "pct": -0.96,
+      "price": 262.48,
+      "change": 3.74,
+      "pct": 1.45,
       "date": "12/01",
       "prev_close": 258.74,
       "prev_date": "11/30"
@@ -128,9 +128,9 @@
     {
       "symbol": "MSFT",
       "name": "微軟 Azure",
-      "price": 476.79,
-      "change": -10.41,
-      "pct": -2.14,
+      "price": 475.46,
+      "change": -11.74,
+      "pct": -2.41,
       "date": "12/01",
       "prev_close": 487.2,
       "prev_date": "11/30"
@@ -138,9 +138,9 @@
     {
       "symbol": "GOOGL",
       "name": "Alphabet GCP",
-      "price": 296.73,
-      "change": 1.57,
-      "pct": 0.53,
+      "price": 299.98,
+      "change": 4.82,
+      "pct": 1.63,
       "date": "12/01",
       "prev_close": 295.16,
       "prev_date": "11/30"
@@ -148,9 +148,9 @@
     {
       "symbol": "ORCL",
       "name": "Oracle Cloud",
-      "price": 108.89,
-      "change": -1.55,
-      "pct": -1.4,
+      "price": 109.23,
+      "change": -1.21,
+      "pct": -1.1,
       "date": "12/01",
       "prev_close": 110.44,
       "prev_date": "11/30"
@@ -158,9 +158,9 @@
     {
       "symbol": "META",
       "name": "Meta",
-      "price": 647.8,
-      "change": 14.33,
-      "pct": 2.26,
+      "price": 647.97,
+      "change": 14.5,
+      "pct": 2.29,
       "date": "12/01",
       "prev_close": 633.47,
       "prev_date": "11/30"
@@ -168,9 +168,9 @@
     {
       "symbol": "IBM",
       "name": "IBM Cloud",
-      "price": 245.18,
-      "change": -0.06,
-      "pct": -0.02,
+      "price": 246.54,
+      "change": 1.3,
+      "pct": 0.53,
       "date": "12/01",
       "prev_close": 245.24,
       "prev_date": "11/30"
@@ -178,9 +178,9 @@
     {
       "symbol": "AAPL",
       "name": "Apple",
-      "price": 350.29,
-      "change": -3.71,
-      "pct": -1.05,
+      "price": 351.19,
+      "change": -2.81,
+      "pct": -0.79,
       "date": "12/01",
       "prev_close": 354.0,
       "prev_date": "11/30"
@@ -190,9 +190,9 @@
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 157.73,
-      "change": 5.18,
-      "pct": 3.4,
+      "price": 156.67,
+      "change": 4.12,
+      "pct": 2.7,
       "date": "12/01",
       "prev_close": 152.55,
       "prev_date": "11/30"
@@ -200,9 +200,9 @@
     {
       "symbol": "AMD",
       "name": "超微 AMD",
-      "price": 459.65,
-      "change": 31.87,
-      "pct": 7.45,
+      "price": 463.7,
+      "change": 35.92,
+      "pct": 8.4,
       "date": "12/01",
       "prev_close": 427.78,
       "prev_date": "11/30"
@@ -210,9 +210,9 @@
     {
       "symbol": "AVGO",
       "name": "Broadcom",
-      "price": 341.7,
-      "change": 17.4,
-      "pct": 5.37,
+      "price": 341.86,
+      "change": 17.56,
+      "pct": 5.41,
       "date": "12/01",
       "prev_close": 324.3,
       "prev_date": "11/30"
@@ -220,9 +220,9 @@
     {
       "symbol": "MRVL",
       "name": "Marvell",
-      "price": 151.33,
-      "change": 6.4,
-      "pct": 4.42,
+      "price": 153.67,
+      "change": 8.74,
+      "pct": 6.03,
       "date": "12/01",
       "prev_close": 144.93,
       "prev_date": "11/30"
@@ -232,9 +232,9 @@
     {
       "symbol": "INTC",
       "name": "Intel",
-      "price": 61.46,
-      "change": 2.26,
-      "pct": 3.82,
+      "price": 62.54,
+      "change": 3.34,
+      "pct": 5.64,
       "date": "12/01",
       "prev_close": 59.2,
       "prev_date": "11/30"
@@ -242,9 +242,9 @@
     {
       "symbol": "QCOM",
       "name": "Qualcomm",
-      "price": 167.45,
-      "change": -3.28,
-      "pct": -1.92,
+      "price": 170.67,
+      "change": -0.06,
+      "pct": -0.04,
       "date": "12/01",
       "prev_close": 170.73,
       "prev_date": "11/30"
@@ -252,9 +252,9 @@
     {
       "symbol": "ARM",
       "name": "Arm Holdings",
-      "price": 176.64,
-      "change": 5.32,
-      "pct": 3.11,
+      "price": 179.48,
+      "change": 8.16,
+      "pct": 4.76,
       "date": "12/01",
       "prev_close": 171.32,
       "prev_date": "11/30"
@@ -264,9 +264,9 @@
     {
       "symbol": "COHR",
       "name": "Coherent",
-      "price": 263.19,
-      "change": 20.55,
-      "pct": 8.47,
+      "price": 265.86,
+      "change": 23.22,
+      "pct": 9.57,
       "date": "12/01",
       "prev_close": 242.64,
       "prev_date": "11/30"
@@ -274,9 +274,9 @@
     {
       "symbol": "LITE",
       "name": "Lumentum",
-      "price": 570.45,
-      "change": 19.71,
-      "pct": 3.58,
+      "price": 580.35,
+      "change": 29.61,
+      "pct": 5.38,
       "date": "12/01",
       "prev_close": 550.74,
       "prev_date": "11/30"
@@ -284,9 +284,9 @@
     {
       "symbol": "CIEN",
       "name": "Ciena",
-      "price": 289.7,
-      "change": 13.29,
-      "pct": 4.81,
+      "price": 296.11,
+      "change": 19.7,
+      "pct": 7.13,
       "date": "12/01",
       "prev_close": 276.41,
       "prev_date": "11/30"
@@ -294,9 +294,9 @@
     {
       "symbol": "AAOI",
       "name": "Applied Optoelectronics",
-      "price": 42.92,
-      "change": 0.84,
-      "pct": 2.0,
+      "price": 43.8,
+      "change": 1.72,
+      "pct": 4.09,
       "date": "12/01",
       "prev_close": 42.08,
       "prev_date": "11/30"
@@ -304,9 +304,9 @@
     {
       "symbol": "VIAV",
       "name": "Viavi Solutions",
-      "price": 32.17,
-      "change": 1.73,
-      "pct": 5.68,
+      "price": 32.71,
+      "change": 2.27,
+      "pct": 7.46,
       "date": "12/01",
       "prev_close": 30.44,
       "prev_date": "11/30"
@@ -316,9 +316,9 @@
     {
       "symbol": "VST",
       "name": "Vistra",
-      "price": 130.23,
-      "change": 3.36,
-      "pct": 2.65,
+      "price": 131.01,
+      "change": 4.14,
+      "pct": 3.26,
       "date": "12/01",
       "prev_close": 126.87,
       "prev_date": "11/30"
@@ -326,9 +326,9 @@
     {
       "symbol": "CEG",
       "name": "Constellation Energy",
-      "price": 250.37,
-      "change": 10.67,
-      "pct": 4.45,
+      "price": 253.43,
+      "change": 13.73,
+      "pct": 5.73,
       "date": "12/01",
       "prev_close": 239.7,
       "prev_date": "11/30"
@@ -336,9 +336,9 @@
     {
       "symbol": "GEV",
       "name": "GE Vernova",
-      "price": 785.11,
-      "change": 8.85,
-      "pct": 1.14,
+      "price": 802.72,
+      "change": 26.46,
+      "pct": 3.41,
       "date": "12/01",
       "prev_close": 776.26,
       "prev_date": "11/30"
@@ -346,9 +346,9 @@
     {
       "symbol": "ETN",
       "name": "Eaton",
-      "price": 346.42,
-      "change": 15.96,
-      "pct": 4.83,
+      "price": 351.36,
+      "change": 20.9,
+      "pct": 6.32,
       "date": "12/01",
       "prev_close": 330.46,
       "prev_date": "11/30"
@@ -356,9 +356,9 @@
     {
       "symbol": "NEE",
       "name": "NextEra Energy",
-      "price": 84.9,
-      "change": -0.1,
-      "pct": -0.12,
+      "price": 85.73,
+      "change": 0.73,
+      "pct": 0.86,
       "date": "12/01",
       "prev_close": 85.0,
       "prev_date": "11/30"
@@ -368,9 +368,9 @@
     {
       "symbol": "SPY",
       "name": "S&P 500 SPY",
-      "price": 737.85,
-      "change": 4.93,
-      "pct": 0.67,
+      "price": 739.05,
+      "change": 6.13,
+      "pct": 0.84,
       "date": "12/01",
       "prev_close": 732.92,
       "prev_date": "11/30"
@@ -378,9 +378,9 @@
     {
       "symbol": "QQQ",
       "name": "Nasdaq 100 QQQ",
-      "price": 666.32,
-      "change": 8.17,
-      "pct": 1.24,
+      "price": 670.01,
+      "change": 11.86,
+      "pct": 1.8,
       "date": "12/01",
       "prev_close": 658.15,
       "prev_date": "11/30"
@@ -388,9 +388,9 @@
     {
       "symbol": "VOO",
       "name": "Vanguard S&P VOO",
-      "price": 678.18,
-      "change": 5.34,
-      "pct": 0.79,
+      "price": 679.33,
+      "change": 6.49,
+      "pct": 0.96,
       "date": "12/01",
       "prev_close": 672.84,
       "prev_date": "11/30"
@@ -398,9 +398,9 @@
     {
       "symbol": "SCHD",
       "name": "Dividend SCHD",
-      "price": 35.43,
-      "change": -0.01,
-      "pct": -0.03,
+      "price": 35.33,
+      "change": -0.11,
+      "pct": -0.31,
       "date": "12/01",
       "prev_close": 35.44,
       "prev_date": "11/30"
@@ -408,9 +408,9 @@
     {
       "symbol": "VGT",
       "name": "Vanguard IT VGT",
-      "price": 107.64,
-      "change": 1.56,
-      "pct": 1.47,
+      "price": 108.23,
+      "change": 2.15,
+      "pct": 2.03,
       "date": "12/01",
       "prev_close": 106.08,
       "prev_date": "11/30"
@@ -418,9 +418,9 @@
     {
       "symbol": "SOXX",
       "name": "Semiconductor SOXX",
-      "price": 142.87,
-      "change": 4.96,
-      "pct": 3.6,
+      "price": 144.86,
+      "change": 6.95,
+      "pct": 5.04,
       "date": "12/01",
       "prev_close": 137.91,
       "prev_date": "11/30"
@@ -428,9 +428,9 @@
     {
       "symbol": "GLD",
       "name": "黃金 GLD",
-      "price": 329.63,
-      "change": -2.52,
-      "pct": -0.76,
+      "price": 330.62,
+      "change": -1.53,
+      "pct": -0.46,
       "date": "12/01",
       "prev_close": 332.15,
       "prev_date": "11/30"
@@ -438,9 +438,9 @@
     {
       "symbol": "TLT",
       "name": "長債 TLT",
-      "price": 79.94,
-      "change": -1.57,
-      "pct": -1.93,
+      "price": 79.88,
+      "change": -1.63,
+      "pct": -2.0,
       "date": "12/01",
       "prev_close": 81.51,
       "prev_date": "11/30"
@@ -448,9 +448,9 @@
     {
       "symbol": "ARKK",
       "name": "ARK Innovation",
-      "price": 74.32,
-      "change": 2.85,
-      "pct": 3.99,
+      "price": 73.81,
+      "change": 2.34,
+      "pct": 3.27,
       "date": "12/01",
       "prev_close": 71.47,
       "prev_date": "11/30"
