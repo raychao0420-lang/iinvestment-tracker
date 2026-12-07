@@ -1,5 +1,5 @@
 {
-  "updated": "2026/12/08 03:03",
+  "updated": "2026/12/08 05:12",
   "indices": [
     {
       "symbol": "^TWII",
@@ -20,8 +20,8 @@
       "date": "12/07",
       "prev_close": 27.38,
       "prev_date": "12/04",
-      "nav": 27.11,
-      "premium": -8.89
+      "nav": 24.63,
+      "premium": 0.28
     }
   ],
   "semi": [
@@ -332,8 +332,8 @@
       "date": "12/07",
       "prev_close": 29.26,
       "prev_date": "12/04",
-      "nav": 29.12,
-      "premium": -2.54
+      "nav": 28.3,
+      "premium": 0.28
     },
     {
       "symbol": "00919.TW",
@@ -344,8 +344,8 @@
       "date": "12/07",
       "prev_close": 28.05,
       "prev_date": "12/04",
-      "nav": 27.89,
-      "premium": -2.51
+      "nav": 27.06,
+      "premium": 0.48
     },
     {
       "symbol": "00929.TW",
@@ -368,8 +368,8 @@
       "date": "12/07",
       "prev_close": 11.41,
       "prev_date": "12/04",
-      "nav": 11.47,
-      "premium": -3.14
+      "nav": 11.15,
+      "premium": -0.36
     },
     {
       "symbol": "00403A.TW",
@@ -416,8 +416,8 @@
       "date": "12/07",
       "prev_close": 48.06,
       "prev_date": "12/04",
-      "nav": 48.0,
-      "premium": -5.83
+      "nav": 45.16,
+      "premium": 0.09
     },
     {
       "symbol": "00980A.TW",
@@ -428,8 +428,8 @@
       "date": "12/07",
       "prev_close": 19.15,
       "prev_date": "12/04",
-      "nav": 19.19,
-      "premium": -7.76
+      "nav": 17.86,
+      "premium": -0.9
     },
     {
       "symbol": "00631L.TW",
@@ -440,8 +440,8 @@
       "date": "12/07",
       "prev_close": 27.38,
       "prev_date": "12/04",
-      "nav": 27.11,
-      "premium": -8.89
+      "nav": 24.63,
+      "premium": 0.28
     },
     {
       "symbol": "00675L.TW",
@@ -452,8 +452,8 @@
       "date": "12/07",
       "prev_close": 229.55,
       "prev_date": "12/04",
-      "nav": 227.1,
-      "premium": -8.59
+      "nav": 207.2,
+      "premium": 0.19
     },
     {
       "symbol": "00663L.TW",
@@ -476,8 +476,8 @@
       "date": "12/07",
       "prev_close": 8.84,
       "prev_date": "12/04",
-      "nav": 8.72,
-      "premium": -8.49
+      "nav": 7.95,
+      "premium": 0.38
     }
   ]
 }
