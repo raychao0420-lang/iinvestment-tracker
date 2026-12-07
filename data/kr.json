@@ -1,12 +1,12 @@
 {
-  "updated": "2026/12/07 11:49",
+  "updated": "2026/12/07 16:42",
   "indices": [
     {
       "symbol": "^KS11",
       "name": "KOSPI",
-      "price": 5281.06,
-      "change": 39.51,
-      "pct": 0.75,
+      "price": 5223.94,
+      "change": -17.61,
+      "pct": -0.34,
       "date": "12/07",
       "prev_close": 5241.55,
       "prev_date": "12/04"
@@ -14,9 +14,9 @@
     {
       "symbol": "^KQ11",
       "name": "KOSDAQ",
-      "price": 711.78,
-      "change": 0.39,
-      "pct": 0.05,
+      "price": 707.27,
+      "change": -4.12,
+      "pct": -0.58,
       "date": "12/07",
       "prev_close": 711.39,
       "prev_date": "12/04"
@@ -26,9 +26,9 @@
     {
       "symbol": "005930.KS",
       "name": "三星電子",
-      "price": 188400.0,
-      "change": -400.0,
-      "pct": -0.21,
+      "price": 185500.0,
+      "change": -3300.0,
+      "pct": -1.75,
       "date": "12/07",
       "prev_close": 188800.0,
       "prev_date": "12/04"
@@ -36,9 +36,9 @@
     {
       "symbol": "000660.KS",
       "name": "SK 海力士",
-      "price": 1246000.0,
-      "change": -7000.0,
-      "pct": -0.56,
+      "price": 1234000.0,
+      "change": -19000.0,
+      "pct": -1.52,
       "date": "12/07",
       "prev_close": 1253000.0,
       "prev_date": "12/04"
@@ -46,9 +46,9 @@
     {
       "symbol": "042700.KS",
       "name": "漢美半導體",
-      "price": 169600.0,
-      "change": 500.0,
-      "pct": 0.3,
+      "price": 167500.0,
+      "change": -1600.0,
+      "pct": -0.95,
       "date": "12/07",
       "prev_close": 169100.0,
       "prev_date": "12/04"
@@ -56,9 +56,9 @@
     {
       "symbol": "009150.KS",
       "name": "三星電機",
-      "price": 971000.0,
-      "change": 6000.0,
-      "pct": 0.62,
+      "price": 959000.0,
+      "change": -6000.0,
+      "pct": -0.62,
       "date": "12/07",
       "prev_close": 965000.0,
       "prev_date": "12/04"
@@ -68,9 +68,9 @@
     {
       "symbol": "034220.KS",
       "name": "LG Display",
-      "price": 6800.0,
-      "change": 80.0,
-      "pct": 1.19,
+      "price": 6790.0,
+      "change": 70.0,
+      "pct": 1.04,
       "date": "12/07",
       "prev_close": 6720.0,
       "prev_date": "12/04"
@@ -80,9 +80,9 @@
     {
       "symbol": "011070.KS",
       "name": "LG Innotek",
-      "price": 314500.0,
-      "change": 4500.0,
-      "pct": 1.45,
+      "price": 311000.0,
+      "change": 1000.0,
+      "pct": 0.32,
       "date": "12/07",
       "prev_close": 310000.0,
       "prev_date": "12/04"
