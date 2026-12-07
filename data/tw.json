@@ -1,5 +1,5 @@
 {
-  "updated": "2026/12/07 17:08",
+  "updated": "2026/12/08 03:03",
   "indices": [
     {
       "symbol": "^TWII",
@@ -296,8 +296,8 @@
       "date": "12/07",
       "prev_close": 96.4,
       "prev_date": "12/04",
-      "nav": 96.44,
-      "premium": -4.97
+      "nav": 91.31,
+      "premium": 0.37
     },
     {
       "symbol": "006208.TW",
