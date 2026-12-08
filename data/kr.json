@@ -1,91 +1,91 @@
 {
-  "updated": "2026/12/08 06:43",
+  "updated": "2026/12/08 14:55",
   "indices": [
     {
       "symbol": "^KS11",
       "name": "KOSPI",
-      "price": 5223.94,
-      "change": -17.61,
-      "pct": -0.34,
-      "date": "12/07",
-      "prev_close": 5241.55,
-      "prev_date": "12/04"
+      "price": 5328.41,
+      "change": 104.47,
+      "pct": 2.0,
+      "date": "12/08",
+      "prev_close": 5223.94,
+      "prev_date": "12/07"
     },
     {
       "symbol": "^KQ11",
       "name": "KOSDAQ",
-      "price": 707.27,
-      "change": -4.12,
-      "pct": -0.58,
-      "date": "12/07",
-      "prev_close": 711.39,
-      "prev_date": "12/04"
+      "price": 729.53,
+      "change": 22.26,
+      "pct": 3.15,
+      "date": "12/08",
+      "prev_close": 707.27,
+      "prev_date": "12/07"
     }
   ],
   "semi": [
     {
       "symbol": "005930.KS",
       "name": "三星電子",
-      "price": 185500.0,
-      "change": -3300.0,
-      "pct": -1.75,
-      "date": "12/07",
-      "prev_close": 188800.0,
-      "prev_date": "12/04"
+      "price": 187000.0,
+      "change": 1500.0,
+      "pct": 0.81,
+      "date": "12/08",
+      "prev_close": 185500.0,
+      "prev_date": "12/07"
     },
     {
       "symbol": "000660.KS",
       "name": "SK 海力士",
-      "price": 1234000.0,
-      "change": -19000.0,
-      "pct": -1.52,
-      "date": "12/07",
-      "prev_close": 1253000.0,
-      "prev_date": "12/04"
+      "price": 1270000.0,
+      "change": 36000.0,
+      "pct": 2.92,
+      "date": "12/08",
+      "prev_close": 1234000.0,
+      "prev_date": "12/07"
     },
     {
       "symbol": "042700.KS",
       "name": "漢美半導體",
-      "price": 167500.0,
-      "change": -1600.0,
-      "pct": -0.95,
-      "date": "12/07",
-      "prev_close": 169100.0,
-      "prev_date": "12/04"
+      "price": 171000.0,
+      "change": 3500.0,
+      "pct": 2.09,
+      "date": "12/08",
+      "prev_close": 167500.0,
+      "prev_date": "12/07"
     },
     {
       "symbol": "009150.KS",
       "name": "三星電機",
-      "price": 959000.0,
-      "change": -6000.0,
-      "pct": -0.62,
-      "date": "12/07",
-      "prev_close": 965000.0,
-      "prev_date": "12/04"
+      "price": 968000.0,
+      "change": 9000.0,
+      "pct": 0.94,
+      "date": "12/08",
+      "prev_close": 959000.0,
+      "prev_date": "12/07"
     }
   ],
   "display": [
     {
       "symbol": "034220.KS",
       "name": "LG Display",
-      "price": 6790.0,
-      "change": 70.0,
-      "pct": 1.04,
-      "date": "12/07",
-      "prev_close": 6720.0,
-      "prev_date": "12/04"
+      "price": 7050.0,
+      "change": 260.0,
+      "pct": 3.83,
+      "date": "12/08",
+      "prev_close": 6790.0,
+      "prev_date": "12/07"
     }
   ],
   "camera": [
     {
       "symbol": "011070.KS",
       "name": "LG Innotek",
-      "price": 311000.0,
-      "change": 1000.0,
-      "pct": 0.32,
-      "date": "12/07",
-      "prev_close": 310000.0,
-      "prev_date": "12/04"
+      "price": 315000.0,
+      "change": 4000.0,
+      "pct": 1.29,
+      "date": "12/08",
+      "prev_close": 311000.0,
+      "prev_date": "12/07"
     }
   ]
 }
