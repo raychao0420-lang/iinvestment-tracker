@@ -1,10 +1,13 @@
 # -*- coding: utf-8 -*-
-"""美股夜盤即時更新（盤前 / 盤中 / 盤後）。
+"""美股夜盤即時更新（盤前 / 盤中 / 盤後 / 夜盤）。
 抓：美股期貨(ES/NQ/YM/RTY)＋費半代理(SOXX)、現貨指數、以及 us.json 內所有追蹤個股的即時／盤前盤後價。
-只在美東時間 04:00–20:00（週一~五）的延伸交易時段動作，對應台灣約 16:00–08:00。
+美東時間覆蓋：週日21:00起～週五20:00止，扣除每日20:00-21:00維護停機（週五收盤後無夜盤，直接進入週末）。
+2026-12-06 Nasdaq／NYSE Arca 正式上線「23/5」延伸交易新制（21:00-04:00 ET 新增夜盤），
+但 Yahoo 公開 API 截至 2026-12-08 實測尚未同步這段新資料（timestamp 停在舊制盤後收盤那刻不再前進），
+故夜盤報價另外做「資料新鮮度」檢查（見 quote()），Yahoo 真正支援前一律不顯示，避免拿舊收盤價充當即時價。
 產出 data/us_live.json（獨立檔，不與主 update.yml 的 us.json 衝突）。
 資料源：Yahoo v8 chart API（含盤前盤後、免 crumb）。"""
-import requests, json, os
+import requests, json, os, time
 from datetime import datetime
 import pytz
 
@@ -48,7 +51,8 @@ def load_tracked_stocks():
 
 
 def fetch_one(sym):
-    """回傳 (reg_px, prev_close, ext_px)；抓不到回 (None,None,None)。"""
+    """回傳 (reg_px, prev_close, ext_px, last_ts)；抓不到回 (None,None,None,None)。
+    last_ts＝資料序列最後一筆非空報價的 unix 時間戳，給夜盤新鮮度檢查用。"""
     url = (f'https://query1.finance.yahoo.com/v8/finance/chart/{sym}'
            '?range=1d&interval=1m&includePrePost=true')
     try:
@@ -57,30 +61,35 @@ def fetch_one(sym):
         meta = res['meta']
         reg_px = meta.get('regularMarketPrice')
         prev = meta.get('chartPreviousClose')
-        ext_px = None
+        ext_px, last_ts = None, None
         ts = res.get('timestamp')
         closes = (res.get('indicators', {}).get('quote', [{}]) or [{}])[0].get('close')
         if ts and closes:
-            for c in closes:
+            for t, c in zip(ts, closes):
                 if c is not None:
-                    ext_px = c  # 序列最後一筆非空 = 最新成交（含盤前盤後）
-        return reg_px, prev, ext_px
+                    ext_px, last_ts = c, t  # 序列最後一筆非空 = 最新成交（含盤前盤後）
+        return reg_px, prev, ext_px, last_ts
     except Exception as e:
         print(f'  {sym}: {e}')
-        return None, None, None
+        return None, None, None, None
 
 
 def quote(item, session):
-    # 現貨指數在盤前/盤後不交易，regularMarketPrice 會凍結在昨收，
+    # 現貨指數在盤前/盤後/夜盤不交易，regularMarketPrice 會凍結在昨收，
     # 顯示會重播昨天常規盤的漲跌（與日線卡重複）→ 非盤中時跳過，夜盤情緒看期貨即可
     if item['kind'] == 'idx' and session != '盤中':
         return None
-    reg_px, prev, ext_px = fetch_one(item['symbol'])
+    reg_px, prev, ext_px, last_ts = fetch_one(item['symbol'])
     if reg_px is None or prev is None:
         return None
-    if item['kind'] == 'stk' and session in ('盤前', '盤後'):
+    if item['kind'] == 'stk' and session in ('盤前', '盤後', '夜盤'):
+        if session == '夜盤':
+            # Yahoo 尚未全面同步 23/5 新制夜盤報價時，序列最後一筆仍停在舊制盤後收盤那刻，
+            # 新鮮度差太多就跳過，寧可不顯示也不要拿凍結的舊價充當「即時夜盤價」
+            if last_ts is None or (time.time() - last_ts) > 25 * 60:
+                return None
         price = ext_px if ext_px is not None else reg_px
-        ref = reg_px          # 盤前=昨收；盤後=今收（Yahoo 的 regularMarketPrice 隨時段變動）
+        ref = reg_px          # 盤前=昨收；盤後/夜盤=今收（Yahoo 的 regularMarketPrice 隨時段變動）
     else:                     # 期貨、現貨指數、盤中個股
         price = reg_px
         ref = prev            # 對比前一交易日收盤 / 前結算
@@ -92,16 +101,28 @@ def quote(item, session):
 
 
 def session_label(et):
+    """2026-12-06 起 Nasdaq/NYSE Arca 23/5 新制：週日21:00(ET)開盤～週五20:00收盤，
+    中間每個交易日20:00-21:00維護停機、週五收盤後直接進入週末（無週五夜盤）。"""
     t = et.hour * 60 + et.minute
-    if et.weekday() >= 5:
-        return None                       # 週末休市
-    if 4 * 60 <= t < 9 * 60 + 30:
+    wd = et.weekday()                     # Mon=0 … Sun=6
+    if wd == 5:
+        return None                       # 週六全天休市
+    if wd == 6:
+        return '夜盤' if t >= 21 * 60 else None   # 週日21:00起新制夜盤先開盤
+    # 週一～週五
+    if t < 4 * 60:
+        return '夜盤'                      # 延續前一晚（週一是延續週日夜盤）
+    if t < 9 * 60 + 30:
         return '盤前'
-    if 9 * 60 + 30 <= t < 16 * 60:
+    if t < 16 * 60:
         return '盤中'
-    if 16 * 60 <= t < 20 * 60:
+    if t < 20 * 60:
         return '盤後'
-    return None                           # ET 20:00–04:00：延伸盤外，休市
+    if t < 21 * 60:
+        return None                       # 每日20:00-21:00維護停機
+    if wd == 4:
+        return None                       # 週五收盤後無夜盤，直接進入週末
+    return '夜盤'
 
 
 def main():

@@ -658,6 +658,7 @@
   .ul-phase.pre  { background: #422006; color: #fbbf24; }
   .ul-phase.reg  { background: #14532d; color: #4ade80; }
   .ul-phase.post { background: #1e3a5f; color: #7dd3fc; }
+  .ul-phase.night { background: #312e81; color: #a5b4fc; }
   .ul-time { font-size: .58rem; color: var(--t3); margin-left: auto; font-family: 'Courier New', monospace; font-weight: 400; letter-spacing: 0; text-transform: none; }
   .ul-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(102px, 1fr)); gap: .4rem; margin: .2rem .7rem; }
   .ul-card { background: var(--c1); border: 1px solid var(--bdr); border-radius: 8px; padding: .4rem .55rem; }
@@ -750,7 +751,7 @@
 <div class="tab-content pb-5">
   <div class="tab-pane fade" id="us-panel" role="tabpanel">
     <div id="us-live-section" style="display:none">
-      <div class="section-title">美股夜盤<span id="us-live-phase"></span><span class="ul-time" id="us-live-time"></span></div>
+      <div class="section-title" title="那斯達克／NYSE Arca 自2026/12/6起新增「23/5」延伸交易：週日21:00～週五20:00(美東)幾乎全天候交易，每日20:00-21:00維護停機。資料源(Yahoo)尚未同步這段新報價前，此區在夜盤時段會暫時不顯示個股/期貨卡片，不是程式故障。">美股夜盤<span id="us-live-phase"></span><span class="ul-time" id="us-live-time"></span></div>
       <div class="ul-grid" id="us-live-futures"></div>
       <div class="section-title mt-1">現貨指數（即時）</div>
       <div class="ul-grid" id="us-live-indices"></div>
@@ -3599,7 +3600,7 @@ async function loadUsLive() {
     const d = await fetch(`data/us_live.json?t=${Date.now()}`).then(r => r.json());
     const sec = document.getElementById('us-live-section');
     if (!d || !d.session) { sec.style.display = 'none'; return; }
-    const phaseCls = { '盤前': 'pre', '盤中': 'reg', '盤後': 'post' }[d.session] || 'reg';
+    const phaseCls = { '盤前': 'pre', '盤中': 'reg', '盤後': 'post', '夜盤': 'night' }[d.session] || 'reg';
     document.getElementById('us-live-phase').className = 'ul-phase ' + phaseCls;
     document.getElementById('us-live-phase').textContent = d.session;
     document.getElementById('us-live-time').textContent = `美東 ${d.et}｜更新 ${(d.updated||'').slice(-5)}`;
