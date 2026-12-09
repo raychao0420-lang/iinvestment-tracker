@@ -1,5 +1,5 @@
 {
-  "updated": "2026/12/10 04:37",
+  "updated": "2026/12/10 06:45",
   "indices": [
     {
       "symbol": "^TWII",
@@ -28,9 +28,9 @@
     {
       "symbol": "2330.TW",
       "name": "台積電",
-      "price": 2120.0,
-      "change": -10.0,
-      "pct": -0.47,
+      "price": 2113.0,
+      "change": -17.0,
+      "pct": -0.8,
       "date": "12/09",
       "prev_close": 2130.0,
       "prev_date": "12/08"
