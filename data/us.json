@@ -1,5 +1,5 @@
 {
-  "updated": "2026/12/09 05:17",
+  "updated": "2026/12/09 13:08",
   "indices": [
     {
       "symbol": "^GSPC",
@@ -86,9 +86,9 @@
     {
       "symbol": "SPCX",
       "name": "SpaceX",
-      "price": 135.12,
-      "change": 6.92,
-      "pct": 5.4,
+      "price": 135.13,
+      "change": 6.93,
+      "pct": 5.41,
       "date": "12/08",
       "prev_close": 128.2,
       "prev_date": "12/07"
@@ -96,9 +96,9 @@
     {
       "symbol": "EWT",
       "name": "摩台指 EWT",
-      "price": 85.99,
-      "change": 1.12,
-      "pct": 1.32,
+      "price": 86.04,
+      "change": 1.17,
+      "pct": 1.38,
       "date": "12/08",
       "prev_close": 84.87,
       "prev_date": "12/07"
@@ -148,9 +148,9 @@
     {
       "symbol": "ORCL",
       "name": "Oracle Cloud",
-      "price": 97.2,
-      "change": 2.4,
-      "pct": 2.53,
+      "price": 97.18,
+      "change": 2.38,
+      "pct": 2.51,
       "date": "12/08",
       "prev_close": 94.8,
       "prev_date": "12/07"
@@ -388,9 +388,9 @@
     {
       "symbol": "VOO",
       "name": "Vanguard S&P VOO",
-      "price": 665.83,
-      "change": 2.94,
-      "pct": 0.44,
+      "price": 665.88,
+      "change": 2.99,
+      "pct": 0.45,
       "date": "12/08",
       "prev_close": 662.89,
       "prev_date": "12/07"
