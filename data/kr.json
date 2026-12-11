@@ -1,12 +1,12 @@
 {
-  "updated": "2026/12/11 08:42",
+  "updated": "2026/12/11 10:30",
   "indices": [
     {
       "symbol": "^KS11",
       "name": "KOSPI",
-      "price": 5141.48,
-      "change": -209.61,
-      "pct": -3.92,
+      "price": 5112.1,
+      "change": -238.99,
+      "pct": -4.47,
       "date": "12/11",
       "prev_close": 5351.09,
       "prev_date": "12/10"
@@ -26,9 +26,9 @@
     {
       "symbol": "005930.KS",
       "name": "三星電子",
-      "price": 177900.0,
-      "change": -9000.0,
-      "pct": -4.82,
+      "price": 176400.0,
+      "change": -10500.0,
+      "pct": -5.62,
       "date": "12/11",
       "prev_close": 186900.0,
       "prev_date": "12/10"
@@ -36,9 +36,9 @@
     {
       "symbol": "000660.KS",
       "name": "SK 海力士",
-      "price": 1181000.0,
-      "change": -87000.0,
-      "pct": -6.86,
+      "price": 1175000.0,
+      "change": -93000.0,
+      "pct": -7.33,
       "date": "12/11",
       "prev_close": 1268000.0,
       "prev_date": "12/10"
@@ -46,9 +46,9 @@
     {
       "symbol": "042700.KS",
       "name": "漢美半導體",
-      "price": 156450.0,
-      "change": -13950.0,
-      "pct": -8.19,
+      "price": 156500.0,
+      "change": -13900.0,
+      "pct": -8.16,
       "date": "12/11",
       "prev_close": 170400.0,
       "prev_date": "12/10"
@@ -56,9 +56,9 @@
     {
       "symbol": "009150.KS",
       "name": "三星電機",
-      "price": 903000.0,
-      "change": -72000.0,
-      "pct": -7.38,
+      "price": 898000.0,
+      "change": -77000.0,
+      "pct": -7.9,
       "date": "12/11",
       "prev_close": 975000.0,
       "prev_date": "12/10"
@@ -68,9 +68,9 @@
     {
       "symbol": "034220.KS",
       "name": "LG Display",
-      "price": 6890.0,
-      "change": -200.0,
-      "pct": -2.82,
+      "price": 6920.0,
+      "change": -170.0,
+      "pct": -2.4,
       "date": "12/11",
       "prev_close": 7090.0,
       "prev_date": "12/10"
@@ -80,9 +80,9 @@
     {
       "symbol": "011070.KS",
       "name": "LG Innotek",
-      "price": 312500.0,
-      "change": -20000.0,
-      "pct": -6.02,
+      "price": 318500.0,
+      "change": -14000.0,
+      "pct": -4.21,
       "date": "12/11",
       "prev_close": 332500.0,
       "prev_date": "12/10"
