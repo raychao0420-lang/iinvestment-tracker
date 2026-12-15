@@ -1,5 +1,5 @@
 {
-  "updated": "2026/12/15 14:29",
+  "updated": "2026/12/15 20:53",
   "stocks": {
     "TSM": {
       "rsi14": 37.7,
@@ -977,34 +977,34 @@
       "score": 1
     },
     "006208.TW": {
-      "rsi14": 35.4,
-      "rsi21": 37.6,
-      "bias20": -7.8,
-      "bias60": -17.0,
-      "bb_pct": 8.8,
-      "bb_width": 18.9,
-      "bb_low": 187.93,
-      "bb_mid": 207.53,
-      "bb_up": 227.12,
+      "rsi14": 36.0,
+      "rsi21": 38.0,
+      "bias20": -7.4,
+      "bias60": -16.7,
+      "bb_pct": 11.9,
+      "bb_width": 19.5,
+      "bb_low": 186.6,
+      "bb_mid": 206.73,
+      "bb_up": 226.86,
       "squeeze": false,
       "trend": false,
       "zone": "neutral",
       "score": 1
     },
     "0056.TW": {
-      "rsi14": 33.9,
-      "rsi21": 36.3,
-      "bias20": -8.2,
-      "bias60": -17.4,
-      "bb_pct": -2.2,
-      "bb_width": 15.7,
-      "bb_low": 43.47,
-      "bb_mid": 47.17,
-      "bb_up": 50.88,
+      "rsi14": 33.7,
+      "rsi21": 36.2,
+      "bias20": -7.7,
+      "bias60": -17.1,
+      "bb_pct": 0.6,
+      "bb_width": 15.6,
+      "bb_low": 43.25,
+      "bb_mid": 46.9,
+      "bb_up": 50.55,
       "squeeze": false,
       "trend": true,
-      "zone": "strong_buy",
-      "score": 3
+      "zone": "buy",
+      "score": 2
     },
     "00878.TW": {
       "rsi14": 31.4,
@@ -1172,19 +1172,19 @@
       "score": 2
     },
     "00663L.TW": {
-      "rsi14": 34.5,
-      "rsi21": 36.5,
-      "bias20": -16.6,
-      "bias60": -36.2,
-      "bb_pct": 6.8,
-      "bb_width": 38.3,
-      "bb_low": 57.2,
-      "bb_mid": 70.77,
-      "bb_up": 84.33,
+      "rsi14": 35.2,
+      "rsi21": 37.0,
+      "bias20": -15.7,
+      "bias60": -35.8,
+      "bb_pct": 10.2,
+      "bb_width": 39.6,
+      "bb_low": 56.21,
+      "bb_mid": 70.07,
+      "bb_up": 83.93,
       "squeeze": false,
       "trend": false,
-      "zone": "strong_buy",
-      "score": 3
+      "zone": "buy",
+      "score": 2
     },
     "00685L.TW": {
       "rsi14": 35.5,
