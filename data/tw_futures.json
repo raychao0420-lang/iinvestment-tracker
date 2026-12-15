@@ -1,12 +1,12 @@
 {
-  "updated": "2026/12/15 17:55",
+  "updated": "2026/12/15 18:00",
   "futures": [
     {
       "symbol": "TX",
       "name": "台指期",
-      "price": 36045.0,
-      "change": 61.0,
-      "pct": 0.17,
+      "price": 36040.0,
+      "change": 56.0,
+      "pct": 0.16,
       "change_open": -434.0,
       "pct_open": -0.93,
       "contract": "202612",
