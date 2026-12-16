@@ -1,12 +1,12 @@
 {
-  "updated": "2026/12/16 12:15",
+  "updated": "2026/12/16 17:21",
   "indices": [
     {
       "symbol": "^TWII",
       "name": "加權指數",
-      "price": 36651.72,
-      "change": 549.66,
-      "pct": 1.52,
+      "price": 36866.52,
+      "change": 764.46,
+      "pct": 2.12,
       "date": "12/16",
       "prev_close": 36102.06,
       "prev_date": "12/15"
@@ -14,23 +14,23 @@
     {
       "symbol": "00631L.TW",
       "name": "元大台灣50正2",
-      "price": 21.75,
-      "change": 0.6,
-      "pct": 2.84,
+      "price": 22.0,
+      "change": 0.85,
+      "pct": 4.02,
       "date": "12/16",
       "prev_close": 21.15,
       "prev_date": "12/15",
       "nav": 22.35,
-      "premium": -2.68
+      "premium": -1.57
     }
   ],
   "semi": [
     {
       "symbol": "2330.TW",
       "name": "台積電",
-      "price": 2010.0,
-      "change": 10.0,
-      "pct": 0.5,
+      "price": 2020.0,
+      "change": 20.0,
+      "pct": 1.0,
       "date": "12/16",
       "prev_close": 2000.0,
       "prev_date": "12/15"
@@ -38,9 +38,9 @@
     {
       "symbol": "2454.TW",
       "name": "聯發科",
-      "price": 3560.0,
-      "change": 205.0,
-      "pct": 6.11,
+      "price": 3510.0,
+      "change": 155.0,
+      "pct": 4.62,
       "date": "12/16",
       "prev_close": 3355.0,
       "prev_date": "12/15"
@@ -48,9 +48,9 @@
     {
       "symbol": "3711.TW",
       "name": "ASE 日月光",
-      "price": 492.5,
-      "change": 10.0,
-      "pct": 2.07,
+      "price": 492.0,
+      "change": 9.5,
+      "pct": 1.97,
       "date": "12/16",
       "prev_close": 482.5,
       "prev_date": "12/15"
@@ -58,9 +58,9 @@
     {
       "symbol": "2303.TW",
       "name": "聯電",
-      "price": 81.6,
-      "change": 1.9,
-      "pct": 2.38,
+      "price": 82.6,
+      "change": 2.9,
+      "pct": 3.64,
       "date": "12/16",
       "prev_close": 79.7,
       "prev_date": "12/15"
@@ -68,9 +68,9 @@
     {
       "symbol": "3008.TW",
       "name": "大立光",
-      "price": 4110.0,
-      "change": 235.0,
-      "pct": 6.06,
+      "price": 4050.0,
+      "change": 175.0,
+      "pct": 4.52,
       "date": "12/16",
       "prev_close": 3875.0,
       "prev_date": "12/15"
@@ -78,9 +78,9 @@
     {
       "symbol": "6770.TW",
       "name": "力積電",
-      "price": 47.15,
-      "change": 2.95,
-      "pct": 6.67,
+      "price": 47.3,
+      "change": 3.1,
+      "pct": 7.01,
       "date": "12/16",
       "prev_close": 44.2,
       "prev_date": "12/15"
@@ -90,9 +90,9 @@
     {
       "symbol": "1802.TW",
       "name": "台玻",
-      "price": 54.4,
-      "change": 0.3,
-      "pct": 0.55,
+      "price": 53.3,
+      "change": -0.8,
+      "pct": -1.48,
       "date": "12/16",
       "prev_close": 54.1,
       "prev_date": "12/15"
@@ -100,9 +100,9 @@
     {
       "symbol": "3037.TW",
       "name": "欣興",
-      "price": 584.0,
-      "change": 20.0,
-      "pct": 3.55,
+      "price": 597.0,
+      "change": 33.0,
+      "pct": 5.85,
       "date": "12/16",
       "prev_close": 564.0,
       "prev_date": "12/15"
@@ -110,9 +110,9 @@
     {
       "symbol": "8046.TW",
       "name": "南電",
-      "price": 488.5,
-      "change": 5.0,
-      "pct": 1.03,
+      "price": 503.0,
+      "change": 19.5,
+      "pct": 4.03,
       "date": "12/16",
       "prev_close": 483.5,
       "prev_date": "12/15"
@@ -120,9 +120,9 @@
     {
       "symbol": "3189.TW",
       "name": "景碩",
-      "price": 399.0,
-      "change": 10.0,
-      "pct": 2.57,
+      "price": 406.0,
+      "change": 17.0,
+      "pct": 4.37,
       "date": "12/16",
       "prev_close": 389.0,
       "prev_date": "12/15"
@@ -130,9 +130,9 @@
     {
       "symbol": "3149.TW",
       "name": "正達",
-      "price": 65.4,
-      "change": 0.8,
-      "pct": 1.24,
+      "price": 62.5,
+      "change": -2.1,
+      "pct": -3.25,
       "date": "12/16",
       "prev_close": 64.6,
       "prev_date": "12/15"
@@ -142,9 +142,9 @@
     {
       "symbol": "2317.TW",
       "name": "鴻海",
-      "price": 208.5,
-      "change": 2.5,
-      "pct": 1.21,
+      "price": 212.0,
+      "change": 6.0,
+      "pct": 2.91,
       "date": "12/16",
       "prev_close": 206.0,
       "prev_date": "12/15"
@@ -162,9 +162,9 @@
     {
       "symbol": "3231.TW",
       "name": "緯創",
-      "price": 141.5,
-      "change": 0.5,
-      "pct": 0.35,
+      "price": 143.0,
+      "change": 2.0,
+      "pct": 1.42,
       "date": "12/16",
       "prev_close": 141.0,
       "prev_date": "12/15"
@@ -172,9 +172,9 @@
     {
       "symbol": "2356.TW",
       "name": "英業達",
-      "price": 39.55,
-      "change": 0.85,
-      "pct": 2.2,
+      "price": 39.85,
+      "change": 1.15,
+      "pct": 2.97,
       "date": "12/16",
       "prev_close": 38.7,
       "prev_date": "12/15"
@@ -182,9 +182,9 @@
     {
       "symbol": "2376.TW",
       "name": "技嘉",
-      "price": 217.5,
-      "change": 13.5,
-      "pct": 6.62,
+      "price": 221.5,
+      "change": 17.5,
+      "pct": 8.58,
       "date": "12/16",
       "prev_close": 204.0,
       "prev_date": "12/15"
@@ -192,9 +192,9 @@
     {
       "symbol": "6669.TW",
       "name": "緯穎",
-      "price": 1480.0,
-      "change": 110.0,
-      "pct": 8.03,
+      "price": 1505.0,
+      "change": 135.0,
+      "pct": 9.85,
       "date": "12/16",
       "prev_close": 1370.0,
       "prev_date": "12/15"
@@ -204,9 +204,9 @@
     {
       "symbol": "2308.TW",
       "name": "台達電",
-      "price": 962.0,
-      "change": 43.0,
-      "pct": 4.68,
+      "price": 971.0,
+      "change": 52.0,
+      "pct": 5.66,
       "date": "12/16",
       "prev_close": 919.0,
       "prev_date": "12/15"
@@ -214,9 +214,9 @@
     {
       "symbol": "2603.TW",
       "name": "長榮",
-      "price": 240.5,
-      "change": -6.5,
-      "pct": -2.63,
+      "price": 243.5,
+      "change": -3.5,
+      "pct": -1.42,
       "date": "12/16",
       "prev_close": 247.0,
       "prev_date": "12/15"
@@ -226,9 +226,9 @@
     {
       "symbol": "2881.TW",
       "name": "富邦金",
-      "price": 119.0,
-      "change": 1.5,
-      "pct": 1.28,
+      "price": 122.5,
+      "change": 5.0,
+      "pct": 4.26,
       "date": "12/16",
       "prev_close": 117.5,
       "prev_date": "12/15"
@@ -236,9 +236,9 @@
     {
       "symbol": "2882.TW",
       "name": "國泰金",
-      "price": 90.1,
-      "change": -0.5,
-      "pct": -0.55,
+      "price": 90.8,
+      "change": 0.2,
+      "pct": 0.22,
       "date": "12/16",
       "prev_close": 90.6,
       "prev_date": "12/15"
@@ -246,9 +246,9 @@
     {
       "symbol": "2891.TW",
       "name": "中信金",
-      "price": 53.9,
-      "change": -1.4,
-      "pct": -2.53,
+      "price": 54.6,
+      "change": -0.7,
+      "pct": -1.27,
       "date": "12/16",
       "prev_close": 55.3,
       "prev_date": "12/15"
@@ -258,9 +258,9 @@
     {
       "symbol": "8033.TW",
       "name": "雷虎科技",
-      "price": 127.0,
-      "change": -0.5,
-      "pct": -0.39,
+      "price": 124.5,
+      "change": -3.0,
+      "pct": -2.35,
       "date": "12/16",
       "prev_close": 127.5,
       "prev_date": "12/15"
@@ -268,9 +268,9 @@
     {
       "symbol": "2634.TW",
       "name": "漢翔航空",
-      "price": 51.6,
-      "change": -0.7,
-      "pct": -1.34,
+      "price": 51.9,
+      "change": -0.4,
+      "pct": -0.76,
       "date": "12/16",
       "prev_close": 52.3,
       "prev_date": "12/15"
@@ -278,9 +278,9 @@
     {
       "symbol": "4961.TW",
       "name": "鼎天國際",
-      "price": 179.0,
-      "change": 3.5,
-      "pct": 1.99,
+      "price": 178.5,
+      "change": 3.0,
+      "pct": 1.71,
       "date": "12/16",
       "prev_close": 175.5,
       "prev_date": "12/15"
@@ -290,194 +290,194 @@
     {
       "symbol": "0050.TW",
       "name": "元大台灣50",
-      "price": 85.9,
-      "change": 0.9,
-      "pct": 1.06,
+      "price": 86.5,
+      "change": 1.5,
+      "pct": 1.76,
       "date": "12/16",
       "prev_close": 85.0,
       "prev_date": "12/15",
       "nav": 86.97,
-      "premium": -1.23
+      "premium": -0.54
     },
     {
       "symbol": "006208.TW",
       "name": "富邦台50",
-      "price": 193.55,
-      "change": 2.15,
-      "pct": 1.12,
+      "price": 194.25,
+      "change": 2.85,
+      "pct": 1.49,
       "date": "12/16",
       "prev_close": 191.4,
       "prev_date": "12/15",
       "nav": 195.68,
-      "premium": -1.09
+      "premium": -0.73
     },
     {
       "symbol": "0056.TW",
       "name": "元大高股息",
-      "price": 43.64,
-      "change": 0.34,
-      "pct": 0.79,
+      "price": 44.17,
+      "change": 0.87,
+      "pct": 2.01,
       "date": "12/16",
       "prev_close": 43.3,
       "prev_date": "12/15",
       "nav": 44.37,
-      "premium": -1.65
+      "premium": -0.45
     },
     {
       "symbol": "00878.TW",
       "name": "國泰永續高股息",
-      "price": 27.04,
-      "change": 0.25,
-      "pct": 0.93,
+      "price": 27.23,
+      "change": 0.44,
+      "pct": 1.64,
       "date": "12/16",
       "prev_close": 26.79,
       "prev_date": "12/15",
       "nav": 27.39,
-      "premium": -1.28
+      "premium": -0.58
     },
     {
       "symbol": "00919.TW",
       "name": "群益台灣精選高息",
-      "price": 24.62,
-      "change": -1.34,
-      "pct": -5.16,
+      "price": 24.82,
+      "change": -1.14,
+      "pct": -4.39,
       "date": "12/16",
       "prev_close": 25.96,
       "prev_date": "12/15",
       "nav": 26.41,
-      "premium": -6.78
+      "premium": -6.02
     },
     {
       "symbol": "00929.TW",
       "name": "復華台灣科技優息",
-      "price": 22.24,
-      "change": 0.56,
-      "pct": 2.58,
+      "price": 22.42,
+      "change": 0.74,
+      "pct": 3.41,
       "date": "12/16",
       "prev_close": 21.68,
       "prev_date": "12/15",
       "nav": 22.04,
-      "premium": 0.91
+      "premium": 1.72
     },
     {
       "symbol": "00940.TW",
       "name": "元大台灣價值高息",
-      "price": 10.79,
-      "change": 0.12,
-      "pct": 1.12,
+      "price": 10.89,
+      "change": 0.22,
+      "pct": 2.06,
       "date": "12/16",
       "prev_close": 10.67,
       "prev_date": "12/15",
       "nav": 10.91,
-      "premium": -1.1
+      "premium": -0.18
     },
     {
       "symbol": "00403A.TW",
       "name": "統一台股升級50",
-      "price": 7.48,
-      "change": 0.24,
-      "pct": 3.31,
+      "price": 7.51,
+      "change": 0.27,
+      "pct": 3.73,
       "date": "12/16",
       "prev_close": 7.24,
       "prev_date": "12/15",
       "nav": 7.47,
-      "premium": 0.13
+      "premium": 0.54
     },
     {
       "symbol": "00988A.TW",
       "name": "主動統一全球創新",
-      "price": 12.51,
-      "change": 0.37,
-      "pct": 3.05,
+      "price": 12.56,
+      "change": 0.42,
+      "pct": 3.46,
       "date": "12/16",
       "prev_close": 12.14,
       "prev_date": "12/15",
       "nav": 12.27,
-      "premium": 1.96
+      "premium": 2.36
     },
     {
       "symbol": "00981A.TW",
       "name": "主動統一台股增長",
-      "price": 19.85,
-      "change": 0.55,
-      "pct": 2.85,
+      "price": 20.05,
+      "change": 0.75,
+      "pct": 3.89,
       "date": "12/16",
       "prev_close": 19.3,
       "prev_date": "12/15",
       "nav": 20.04,
-      "premium": -0.95
+      "premium": 0.05
     },
     {
       "symbol": "00935.TW",
       "name": "野村臺灣新科技50",
-      "price": 42.23,
-      "change": 1.31,
-      "pct": 3.2,
+      "price": 42.29,
+      "change": 1.37,
+      "pct": 3.35,
       "date": "12/16",
       "prev_close": 40.92,
       "prev_date": "12/15",
       "nav": 42.1,
-      "premium": 0.31
+      "premium": 0.45
     },
     {
       "symbol": "00980A.TW",
       "name": "主動野村臺灣優選",
-      "price": 16.49,
-      "change": 0.55,
-      "pct": 3.45,
+      "price": 16.66,
+      "change": 0.72,
+      "pct": 4.52,
       "date": "12/16",
       "prev_close": 15.94,
       "prev_date": "12/15",
       "nav": 16.46,
-      "premium": 0.18
+      "premium": 1.22
     },
     {
       "symbol": "00631L.TW",
       "name": "元大台灣50正2",
-      "price": 21.75,
-      "change": 0.6,
-      "pct": 2.84,
+      "price": 22.0,
+      "change": 0.85,
+      "pct": 4.02,
       "date": "12/16",
       "prev_close": 21.15,
       "prev_date": "12/15",
       "nav": 22.35,
-      "premium": -2.68
+      "premium": -1.57
     },
     {
       "symbol": "00675L.TW",
       "name": "富邦台灣加權正2",
-      "price": 182.85,
-      "change": 5.25,
-      "pct": 2.96,
+      "price": 184.05,
+      "change": 6.45,
+      "pct": 3.63,
       "date": "12/16",
       "prev_close": 177.6,
       "prev_date": "12/15",
       "nav": 187.47,
-      "premium": -2.46
+      "premium": -1.82
     },
     {
       "symbol": "00663L.TW",
       "name": "國泰臺灣加權正2",
-      "price": 60.9,
-      "change": 1.85,
-      "pct": 3.13,
+      "price": 61.4,
+      "change": 2.35,
+      "pct": 3.98,
       "date": "12/16",
       "prev_close": 59.05,
       "prev_date": "12/15",
       "nav": 62.5,
-      "premium": -2.56
+      "premium": -1.76
     },
     {
       "symbol": "00685L.TW",
       "name": "群益臺灣加權正2",
-      "price": 7.02,
-      "change": 0.19,
-      "pct": 2.78,
+      "price": 7.11,
+      "change": 0.28,
+      "pct": 4.1,
       "date": "12/16",
       "prev_close": 6.83,
       "prev_date": "12/15",
       "nav": 7.2,
-      "premium": -2.5
+      "premium": -1.25
     }
   ]
 }
