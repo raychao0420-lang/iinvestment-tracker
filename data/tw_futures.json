@@ -1,12 +1,12 @@
 {
-  "updated": "2026/12/16 12:45",
+  "updated": "2026/12/16 12:50",
   "futures": [
     {
       "symbol": "TX",
       "name": "台指期",
-      "price": 36892.0,
-      "change": 751.0,
-      "pct": 2.08,
+      "price": 36888.0,
+      "change": 747.0,
+      "pct": 2.07,
       "change_open": -434.0,
       "pct_open": -0.93,
       "contract": "202701",
@@ -15,8 +15,8 @@
     {
       "symbol": "MTX",
       "name": "小台",
-      "price": 36898.0,
-      "change": 757.0,
+      "price": 36895.0,
+      "change": 754.0,
       "pct": 2.09,
       "change_open": -232.0,
       "pct_open": -0.5,
@@ -26,9 +26,9 @@
     {
       "symbol": "TMF",
       "name": "微台",
-      "price": 36899.0,
-      "change": 758.0,
-      "pct": 2.1,
+      "price": 36895.0,
+      "change": 754.0,
+      "pct": 2.09,
       "change_open": -421.0,
       "pct_open": -0.91,
       "contract": "202701",
@@ -37,9 +37,9 @@
     {
       "symbol": "TE",
       "name": "電子期",
-      "price": 36900.0,
-      "change": 759.0,
-      "pct": 2.1,
+      "price": 36894.0,
+      "change": 753.0,
+      "pct": 2.08,
       "change_open": -21.0,
       "pct_open": -0.7,
       "contract": "202701",
