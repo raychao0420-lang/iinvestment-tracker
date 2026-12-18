@@ -1,5 +1,5 @@
 {
-  "updated": "2026/12/18 09:47",
+  "updated": "2026/12/18 16:35",
   "indices": [
     {
       "symbol": "^GSPC",
@@ -220,9 +220,9 @@
     {
       "symbol": "MRVL",
       "name": "Marvell",
-      "price": 176.68,
-      "change": 17.53,
-      "pct": 11.01,
+      "price": 176.69,
+      "change": 17.54,
+      "pct": 11.02,
       "date": "12/17",
       "prev_close": 159.15,
       "prev_date": "12/16"

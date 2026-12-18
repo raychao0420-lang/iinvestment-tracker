@@ -1,12 +1,12 @@
 {
-  "updated": "2026/12/18 09:47",
+  "updated": "2026/12/18 16:35",
   "indices": [
     {
       "symbol": "^N225",
       "name": "日經 225",
-      "price": 60458.43,
-      "change": 692.47,
-      "pct": 1.16,
+      "price": 60482.35,
+      "change": 716.39,
+      "pct": 1.2,
       "date": "12/18",
       "prev_close": 59765.96,
       "prev_date": "12/17"
@@ -16,9 +16,9 @@
     {
       "symbol": "8035.T",
       "name": "東京威力科創",
-      "price": 8665.0,
-      "change": 72.0,
-      "pct": 0.84,
+      "price": 8606.0,
+      "change": 13.0,
+      "pct": 0.15,
       "date": "12/18",
       "prev_close": 8593.0,
       "prev_date": "12/17"
@@ -26,9 +26,9 @@
     {
       "symbol": "6857.T",
       "name": "Advantest",
-      "price": 29185.0,
-      "change": 1280.0,
-      "pct": 4.59,
+      "price": 29285.0,
+      "change": 1380.0,
+      "pct": 4.95,
       "date": "12/18",
       "prev_close": 27905.0,
       "prev_date": "12/17"
@@ -36,9 +36,9 @@
     {
       "symbol": "6920.T",
       "name": "Lasertec",
-      "price": 38660.0,
-      "change": 1240.0,
-      "pct": 3.31,
+      "price": 38260.0,
+      "change": 840.0,
+      "pct": 2.24,
       "date": "12/18",
       "prev_close": 37420.0,
       "prev_date": "12/17"
@@ -46,9 +46,9 @@
     {
       "symbol": "6146.T",
       "name": "Disco",
-      "price": 47240.0,
-      "change": 430.0,
-      "pct": 0.92,
+      "price": 46630.0,
+      "change": -180.0,
+      "pct": -0.38,
       "date": "12/18",
       "prev_close": 46810.0,
       "prev_date": "12/17"
@@ -58,9 +58,9 @@
     {
       "symbol": "4063.T",
       "name": "信越化學",
-      "price": 5643.0,
-      "change": 54.0,
-      "pct": 0.97,
+      "price": 5638.0,
+      "change": 49.0,
+      "pct": 0.88,
       "date": "12/18",
       "prev_close": 5589.0,
       "prev_date": "12/17"
@@ -68,9 +68,9 @@
     {
       "symbol": "3436.T",
       "name": "SUMCO",
-      "price": 2372.0,
-      "change": 21.0,
-      "pct": 0.89,
+      "price": 2367.0,
+      "change": 16.0,
+      "pct": 0.68,
       "date": "12/18",
       "prev_close": 2351.0,
       "prev_date": "12/17"
@@ -80,9 +80,9 @@
     {
       "symbol": "6861.T",
       "name": "Keyence",
-      "price": 15315.0,
-      "change": 205.0,
-      "pct": 1.36,
+      "price": 15380.0,
+      "change": 270.0,
+      "pct": 1.79,
       "date": "12/18",
       "prev_close": 15110.0,
       "prev_date": "12/17"
@@ -90,9 +90,9 @@
     {
       "symbol": "6758.T",
       "name": "Sony",
-      "price": 4125.0,
-      "change": 69.0,
-      "pct": 1.7,
+      "price": 4084.0,
+      "change": 28.0,
+      "pct": 0.69,
       "date": "12/18",
       "prev_close": 4056.0,
       "prev_date": "12/17"
@@ -100,9 +100,9 @@
     {
       "symbol": "6762.T",
       "name": "TDK",
-      "price": 2646.5,
-      "change": 55.0,
-      "pct": 2.12,
+      "price": 2602.5,
+      "change": 11.0,
+      "pct": 0.42,
       "date": "12/18",
       "prev_close": 2591.5,
       "prev_date": "12/17"
@@ -110,9 +110,9 @@
     {
       "symbol": "7741.T",
       "name": "Hoya",
-      "price": 24895.0,
-      "change": 125.0,
-      "pct": 0.5,
+      "price": 24910.0,
+      "change": 140.0,
+      "pct": 0.57,
       "date": "12/18",
       "prev_close": 24770.0,
       "prev_date": "12/17"
@@ -122,9 +122,9 @@
     {
       "symbol": "9984.T",
       "name": "SoftBank Group",
-      "price": 4222.0,
-      "change": 33.0,
-      "pct": 0.79,
+      "price": 4229.0,
+      "change": 40.0,
+      "pct": 0.95,
       "date": "12/18",
       "prev_close": 4189.0,
       "prev_date": "12/17"
@@ -134,9 +134,9 @@
     {
       "symbol": "7203.T",
       "name": "Toyota",
-      "price": 3282.0,
-      "change": 9.0,
-      "pct": 0.27,
+      "price": 3314.0,
+      "change": 41.0,
+      "pct": 1.25,
       "date": "12/18",
       "prev_close": 3273.0,
       "prev_date": "12/17"
@@ -144,9 +144,9 @@
     {
       "symbol": "7267.T",
       "name": "Honda",
-      "price": 1767.0,
-      "change": -13.5,
-      "pct": -0.76,
+      "price": 1783.0,
+      "change": 2.5,
+      "pct": 0.14,
       "date": "12/18",
       "prev_close": 1780.5,
       "prev_date": "12/17"
@@ -154,9 +154,9 @@
     {
       "symbol": "6902.T",
       "name": "Denso",
-      "price": 1927.5,
-      "change": -10.0,
-      "pct": -0.52,
+      "price": 1947.0,
+      "change": 9.5,
+      "pct": 0.49,
       "date": "12/18",
       "prev_close": 1937.5,
       "prev_date": "12/17"
@@ -166,9 +166,9 @@
     {
       "symbol": "1321.T",
       "name": "NEXT日経225 ETF",
-      "price": 629.6,
-      "change": 8.0,
-      "pct": 1.29,
+      "price": 628.8,
+      "change": 7.2,
+      "pct": 1.16,
       "date": "12/18",
       "prev_close": 621.6,
       "prev_date": "12/17"
@@ -176,9 +176,9 @@
     {
       "symbol": "1306.T",
       "name": "NEXT TOPIX ETF",
-      "price": 404.2,
-      "change": 3.5,
-      "pct": 0.87,
+      "price": 404.3,
+      "change": 3.6,
+      "pct": 0.9,
       "date": "12/18",
       "prev_close": 400.7,
       "prev_date": "12/17"
@@ -186,9 +186,9 @@
     {
       "symbol": "1570.T",
       "name": "日経225レバレッジ ETF",
-      "price": 56390.0,
-      "change": 1350.0,
-      "pct": 2.45,
+      "price": 56300.0,
+      "change": 1260.0,
+      "pct": 2.29,
       "date": "12/18",
       "prev_close": 55040.0,
       "prev_date": "12/17"
@@ -196,9 +196,9 @@
     {
       "symbol": "2631.T",
       "name": "MAXIS全世界(除日本)",
-      "price": 31250.0,
-      "change": 480.0,
-      "pct": 1.56,
+      "price": 31220.0,
+      "change": 450.0,
+      "pct": 1.46,
       "date": "12/18",
       "prev_close": 30770.0,
       "prev_date": "12/17"
@@ -206,9 +206,9 @@
     {
       "symbol": "2558.T",
       "name": "MAXIS S&P500(JPY)",
-      "price": 3312.0,
-      "change": 49.0,
-      "pct": 1.5,
+      "price": 3307.0,
+      "change": 44.0,
+      "pct": 1.35,
       "date": "12/18",
       "prev_close": 3263.0,
       "prev_date": "12/17"
