@@ -1,5 +1,5 @@
 {
-  "updated": "2026/12/24 10:55",
+  "updated": "2026/12/24 17:05",
   "indices": [
     {
       "symbol": "^GSPC",
@@ -44,8 +44,8 @@
     {
       "symbol": "^SOX",
       "name": "費城半導體",
-      "price": 9831.26,
-      "change": 168.63,
+      "price": 9831.27,
+      "change": 168.64,
       "pct": 1.75,
       "date": "12/23",
       "prev_close": 9662.63,
