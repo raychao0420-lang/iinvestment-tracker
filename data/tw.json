@@ -1,5 +1,5 @@
 {
-  "updated": "2026/12/29 00:19",
+  "updated": "2026/12/29 02:12",
   "indices": [
     {
       "symbol": "^TWII",
@@ -314,14 +314,14 @@
     {
       "symbol": "0056.TW",
       "name": "元大高股息",
-      "price": 44.66,
-      "change": -0.1,
-      "pct": -0.22,
+      "price": 44.56,
+      "change": -0.2,
+      "pct": -0.45,
       "date": "12/28",
       "prev_close": 44.76,
       "prev_date": "12/24",
       "nav": 44.82,
-      "premium": -0.36
+      "premium": -0.58
     },
     {
       "symbol": "00878.TW",
