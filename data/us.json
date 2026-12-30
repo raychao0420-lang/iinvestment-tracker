@@ -1,5 +1,5 @@
 {
-  "updated": "2026/12/30 09:52",
+  "updated": "2026/12/30 11:01",
   "indices": [
     {
       "symbol": "^GSPC",
@@ -388,9 +388,9 @@
     {
       "symbol": "VOO",
       "name": "Vanguard S&P VOO",
-      "price": 676.89,
-      "change": -2.33,
-      "pct": -0.34,
+      "price": 676.87,
+      "change": -2.35,
+      "pct": -0.35,
       "date": "12/29",
       "prev_close": 679.22,
       "prev_date": "12/28"
