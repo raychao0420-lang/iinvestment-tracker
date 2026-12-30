@@ -1,5 +1,5 @@
 {
-  "updated": "2026/12/30 15:26",
+  "updated": "2026/12/30 20:05",
   "indices": [
     {
       "symbol": "^TWII",
@@ -20,8 +20,8 @@
       "date": "12/30",
       "prev_close": 24.34,
       "prev_date": "12/29",
-      "nav": 23.2,
-      "premium": 4.09
+      "nav": 24.34,
+      "premium": 1.44
     }
   ],
   "semi": [
@@ -296,8 +296,8 @@
       "date": "12/30",
       "prev_close": 90.8,
       "prev_date": "12/29",
-      "nav": 88.81,
-      "premium": 1.9
+      "nav": 90.74,
+      "premium": 0.84
     },
     {
       "symbol": "006208.TW",
@@ -308,8 +308,8 @@
       "date": "12/30",
       "prev_close": 204.3,
       "prev_date": "12/29",
-      "nav": 199.8,
-      "premium": 1.85
+      "nav": 204.14,
+      "premium": 0.86
     },
     {
       "symbol": "0056.TW",
@@ -320,8 +320,8 @@
       "date": "12/30",
       "prev_close": 45.62,
       "prev_date": "12/29",
-      "nav": 44.56,
-      "premium": 2.04
+      "nav": 45.69,
+      "premium": 0.15
     },
     {
       "symbol": "00878.TW",
@@ -332,8 +332,8 @@
       "date": "12/30",
       "prev_close": 28.27,
       "prev_date": "12/29",
-      "nav": 27.6,
-      "premium": 2.17
+      "nav": 28.25,
+      "premium": 0.6
     },
     {
       "symbol": "00919.TW",
@@ -344,8 +344,8 @@
       "date": "12/30",
       "prev_close": 26.3,
       "prev_date": "12/29",
-      "nav": 26.06,
-      "premium": 0.77
+      "nav": 26.38,
+      "premium": -0.04
     },
     {
       "symbol": "00929.TW",
@@ -356,8 +356,8 @@
       "date": "12/30",
       "prev_close": 23.45,
       "prev_date": "12/29",
-      "nav": 22.94,
-      "premium": 1.35
+      "nav": 23.41,
+      "premium": -0.26
     },
     {
       "symbol": "00940.TW",
@@ -368,8 +368,8 @@
       "date": "12/30",
       "prev_close": 11.53,
       "prev_date": "12/29",
-      "nav": 11.39,
-      "premium": 1.14
+      "nav": 11.59,
+      "premium": -0.35
     },
     {
       "symbol": "00403A.TW",
@@ -380,8 +380,8 @@
       "date": "12/30",
       "prev_close": 7.63,
       "prev_date": "12/29",
-      "nav": 7.33,
-      "premium": 2.59
+      "nav": 7.62,
+      "premium": -0.13
     },
     {
       "symbol": "00988A.TW",
@@ -392,8 +392,8 @@
       "date": "12/30",
       "prev_close": 13.5,
       "prev_date": "12/29",
-      "nav": 13.53,
-      "premium": 0.37
+      "nav": 13.41,
+      "premium": 1.79
     },
     {
       "symbol": "00981A.TW",
@@ -404,8 +404,8 @@
       "date": "12/30",
       "prev_close": 20.41,
       "prev_date": "12/29",
-      "nav": 19.44,
-      "premium": 3.09
+      "nav": 20.37,
+      "premium": -0.2
     },
     {
       "symbol": "00935.TW",
@@ -416,8 +416,8 @@
       "date": "12/30",
       "prev_close": 44.41,
       "prev_date": "12/29",
-      "nav": 42.78,
-      "premium": 3.2
+      "nav": 44.4,
+      "premium": 0.38
     },
     {
       "symbol": "00980A.TW",
@@ -428,8 +428,8 @@
       "date": "12/30",
       "prev_close": 16.96,
       "prev_date": "12/29",
-      "nav": 16.22,
-      "premium": 3.08
+      "nav": 16.99,
+      "premium": -0.24
     },
     {
       "symbol": "00631L.TW",
@@ -440,8 +440,8 @@
       "date": "12/30",
       "prev_close": 24.34,
       "prev_date": "12/29",
-      "nav": 23.2,
-      "premium": 4.09
+      "nav": 24.34,
+      "premium": 1.44
     },
     {
       "symbol": "00675L.TW",
@@ -452,8 +452,8 @@
       "date": "12/30",
       "prev_close": 204.75,
       "prev_date": "12/29",
-      "nav": 193.54,
-      "premium": 4.37
+      "nav": 204.69,
+      "premium": 0.93
     },
     {
       "symbol": "00663L.TW",
@@ -464,8 +464,8 @@
       "date": "12/30",
       "prev_close": 68.25,
       "prev_date": "12/29",
-      "nav": 64.48,
-      "premium": 4.53
+      "nav": 68.22,
+      "premium": 0.92
     },
     {
       "symbol": "00685L.TW",
@@ -476,8 +476,8 @@
       "date": "12/30",
       "prev_close": 7.85,
       "prev_date": "12/29",
-      "nav": 7.43,
-      "premium": 4.44
+      "nav": 7.86,
+      "premium": 0.89
     }
   ]
 }
