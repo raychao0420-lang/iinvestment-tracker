@@ -1,5 +1,5 @@
 {
-  "updated": "2026/12/31 11:06",
+  "updated": "2026/12/31 17:40",
   "indices": [
     {
       "symbol": "^GSPC",
@@ -34,8 +34,8 @@
     {
       "symbol": "^RUT",
       "name": "羅素 2000",
-      "price": 2645.17,
-      "change": -41.16,
+      "price": 2645.18,
+      "change": -41.15,
       "pct": -1.53,
       "date": "12/30",
       "prev_close": 2686.33,
